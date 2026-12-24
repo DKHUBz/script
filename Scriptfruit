@@ -1,0 +1,2 @@
+#bloxfruits 
+loadstring(game:HttpGet("https://raw.githubusercontent.com/DKHUBz/BloxFruitDKHUB/refs/heads/main/dist/BF.lua"))()
