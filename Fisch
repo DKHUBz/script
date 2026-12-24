@@ -1,0 +1,2 @@
+#fisch
+loadstring(game:HttpGet("https://raw.githubusercontent.com/DKHUBz/DKHUB-Fisch/refs/heads/main/dist/DKHUB_Fisch.lua"))()
