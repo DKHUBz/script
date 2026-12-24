@@ -1,0 +1,2 @@
+#scrilp anime adventues
+loadstring(game:HttpGet("https://raw.githubusercontent.com/DKHUBz/AnimeAdventures/main/DKHUB_V1.lua"))()
