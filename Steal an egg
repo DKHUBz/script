@@ -1,0 +1,2 @@
+#steal an egg
+loadstring(game:HttpGet("https://raw.githubusercontent.com/DKHUBz/DKHUB-StealAnEgg/refs/heads/main/dist/DKHUB_StealAnEgg.lua"))()
