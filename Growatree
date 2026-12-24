@@ -1,0 +1,2 @@
+#growatreeanegg
+loadstring(game:HttpGet("https://raw.githubusercontent.com/DKHUBz/Grow-a-Tree-and-Grow-an-Egg-DKHUB/refs/heads/main/dist/CTGE.lua"))()
